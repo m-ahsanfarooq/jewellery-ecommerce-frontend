@@ -10,10 +10,8 @@ void main() {
   usePathUrlStrategy();
   if (kDebugMode) {
     ApiClient.create('http://192.168.1.103:3014/api/v1/');
-
-    // EcomApiClient.create('http://192.168.10.12:3014/api/v1/');
   } else {
-    ApiClient.create('https://ecommerce.cognitivehealthintl.com/api/v1/');
+    ApiClient.create('https://abc.com/api/v1/');
   }
 
   runApp(const MyApp());
