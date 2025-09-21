@@ -41,9 +41,13 @@ dependencies:
   rich_text_editor_controller: ^0.0.5
 
   chi_ui_kit:
-    git:
-      url: git@ssh.dev.azure.com:v3/fnawaz/CHI%20Development/chi_ui_kit
-      ref: uikit/v0.0.9
+    git: 
+      url: git@github.com:m-ahsanfarooq/ui_kit.git
+
+  # chi_ui_kit:
+  #   git:
+  #     url: git@ssh.dev.azure.com:v3/fnawaz/CHI%20Development/chi_ui_kit
+  #     ref: uikit/v0.0.9
 
 dev_dependencies:
   flutter_test:
@@ -64,6 +68,8 @@ flutter_icons:
 
 dependency_overrides:
    flutter_slidable: ^4.0.0
+   easy_localization: ^3.0.8
+   intl: ^0.20.2
 #  intl: ^0.18.1
 #  file_picker: ^6.2.1
 

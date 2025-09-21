@@ -100,10 +100,11 @@ class LoginWebVU extends StatelessWidget {
           children: [
             Row(
               children: [
-                Image.asset('assets/Logo.png'),
+                Image.asset('assets/logo1.png',height: 50,width: 50,),
                 8.spaceX,
                 Text(
-                  'Daniya\'s Ecommerce',
+                  'Lotusbyhina',
+                  textAlign: TextAlign.end,
                   style: CHIStyles.displayXsSemiBoldStyle,
                 )
               ],

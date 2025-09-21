@@ -78,10 +78,10 @@ class AppTheme {
       fontFamily: 'Inter',
       useMaterial3: true,
       brightness: Brightness.dark,
-      primaryColor: const Color.fromRGBO(153, 144, 255, 1),
+      primaryColor: const Color.fromRGBO(239, 200, 179, 1),
       scaffoldBackgroundColor: Colors.black,
       colorScheme: const ColorScheme.dark().copyWith(
-        primary: const Color.fromRGBO(153, 144, 255, 1),
+        primary: const Color.fromRGBO(239, 200, 179, 1),
         secondary: Colors.black,
         surface: Colors.black,
       ),
@@ -96,7 +96,7 @@ class AppTheme {
         selectedIconTheme: IconThemeData(color: Colors.white),
       ),
       floatingActionButtonTheme: const FloatingActionButtonThemeData(
-          backgroundColor: Color.fromRGBO(153, 144, 255, 1),
+          backgroundColor: Color.fromRGBO(239, 200, 179, 1),
           foregroundColor: Colors.white),
       bottomSheetTheme: const BottomSheetThemeData(
         backgroundColor: Colors.black,
@@ -108,7 +108,7 @@ class AppTheme {
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
             elevation: 0,
-            backgroundColor: const Color.fromRGBO(153, 144, 255, 1),
+            backgroundColor: const Color.fromRGBO(239, 200, 179, 1),
             foregroundColor: Colors.white,
             fixedSize: const Size(double.infinity, 48),
             maximumSize: const Size(double.infinity, 48),
@@ -120,13 +120,13 @@ class AppTheme {
       ),
       textButtonTheme: TextButtonThemeData(
         style: ElevatedButton.styleFrom(
-          foregroundColor: const Color.fromRGBO(153, 144, 255, 1),
+          foregroundColor: const Color.fromRGBO(239, 200, 179, 1),
         ),
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: ElevatedButton.styleFrom(
-          foregroundColor: const Color.fromRGBO(153, 144, 255, 1),
-          side: const BorderSide(color: Color.fromRGBO(153, 144, 255, 1)),
+          foregroundColor: const Color.fromRGBO(239, 200, 179, 1),
+          side: const BorderSide(color: Color.fromRGBO(239, 200, 179, 1)),
           shape: const StadiumBorder(),
         ),
       ),
@@ -135,11 +135,11 @@ class AppTheme {
           indicatorColor: Color.fromRGBO(198, 196, 255, 1)),
       extensions: <ThemeExtension<CHITheme>>{
         CHITheme(
-          primaryColor: const Color.fromRGBO(153, 144, 255, 1),
+          primaryColor: const Color.fromRGBO(239, 200, 179, 1),
           primaryLightColor: Colors.black,
           secondryColor: const Color(0xff4F71AF),
           secondryLightColor: const Color(0xffF3F7FF),
-          accentColor: const Color.fromRGBO(153, 144, 255, 1),
+          accentColor: const Color.fromRGBO(239, 200, 179, 1),
           selectedItemColor: Colors.blue[900],
           cardColor: Colors.black,
           actionButtonColor: const Color(0xff4F71AF),

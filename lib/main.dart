@@ -9,7 +9,7 @@ import 'theme/themes.dart';
 void main() {
   usePathUrlStrategy();
   if (kDebugMode) {
-    ApiClient.create('http://192.168.1.103:3014/api/v1/');
+    ApiClient.create('http://192.168.1.105:3014/api/v1/');
   } else {
     ApiClient.create('https://abc.com/api/v1/');
   }
@@ -23,16 +23,10 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = AppTheme.ecommerce();
     return MaterialApp.router(
-      title: 'Daniya\'s',
+      title: 'Lotusbyhina',
       theme: theme.darkTheme,
       routerConfig: router,
-      // routes: <String, WidgetBuilder>{
-      //   '/': (BuildContext context) => LoginVU(),
-      //   '/privacy': (BuildContext context) => PrivacyPolicyVU(),
-      // },
       debugShowCheckedModeBanner: false,
-      // home: const MyHomePage(title: 'Flutter Demo Home Page'),
-      // home: const LoginVU(),
     );
   }
 }
